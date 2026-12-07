@@ -1,9 +1,9 @@
 # Meet 6 - Student Registration Manager dengan SQL Server dan WPF
 
-**Nama**  : Leyan Harits R W  
-**NRP**   : 5025231288
+**Nama**  : Haenu Narendra Ramadhani
+**NRP**   : 5025231272
 
-Meet 6 melanjutkan aplikasi **Student Registration Manager** dari Meet 5 dengan memindahkan penyimpanan data dari memory ke **SQL Server** menggunakan **ADO.NET (`Microsoft.Data.SqlClient`)**. Praktikum ini terbagi menjadi dua bagian utama: **Hands-On Lab 1** untuk perancangan dan pengujian database di SQL Server Management Studio (SSMS), serta **Hands-On Lab 2** untuk integrasi aplikasi desktop WPF dengan database tersebut.
+latihan Pertemuan 6 melanjutkan aplikasi **Student Registration Manager** dari Pertemuan 5 dengan memindahkan penyimpanan data dari memory ke **SQL Server** menggunakan **ADO.NET (`Microsoft.Data.SqlClient`)**. Praktikum ini terbagi menjadi dua bagian utama: **Hands-On Lab 1** untuk perancangan dan pengujian database di SQL Server Management Studio (SSMS), serta **Hands-On Lab 2** untuk integrasi aplikasi desktop WPF dengan database tersebut.
 
 ## Fokus Meet 6
 
@@ -33,28 +33,13 @@ Models (Mahasiswa & ProgramStudi)
     v
 MainWindow.xaml (DataGrid, Refresh Data, Status & Total)
 ```
-
-## Struktur Database
-
-Database `StudentRegistrationDB` memiliki dua tabel yang berelasi satu ke banyak (`1:N`):
-
-- **`Programs`**: menyimpan master program studi (`ProgramId` PK, `ProgramCode` UNIQUE, `ProgramName`, `IsActive`, `CreatedAt`).
-- **`Students`**: menyimpan data mahasiswa (`StudentId` PK, `NIM` UNIQUE, `Name`, `ProgramId` FK ke `Programs`, `BirthDate`, `Address`, `PhoneNumber`, `CreatedAt`, `UpdatedAt`).
-
 ## Struktur Project
 
 ```text
-Meet 6/
+Pertemuan 6/
 ├── README.md
 ├── Database/
 │   └── StudentRegistrationDB.sql
-├── Images/
-│   ├── 1.png
-│   ├── 2.png
-│   ├── 3.png
-│   ├── 4.png
-│   ├── 5.png
-│   └── 6.png
 └── StudentRegistrationApp/
     ├── App.xaml
     ├── App.xaml.cs
@@ -75,29 +60,3 @@ Meet 6/
    ```powershell
    dotnet run --project "Meet 6\StudentRegistrationApp\StudentRegistrationApp.csproj"
    ```
-
-## Dokumentasi Uji Coba
-
-### 1. Koneksi SQL Server Berhasil di SSMS
-
-![Koneksi SSMS ke localhost SQLEXPRESS](Images/1.png)
-
-### 2. Database `StudentRegistrationDB` pada Object Explorer
-
-![Database StudentRegistrationDB](Images/2.png)
-
-### 3. Isi Tabel `Programs` dan Tabel `Students`
-
-![Tabel Programs dan Students](Images/3.png)
-
-### 4. Pengujian Constraint (`FOREIGN KEY` dan `UNIQUE`)
-
-![Pengujian constraint ditolak oleh SQL Server](Images/4.png)
-
-### 5. Hasil Query `INNER JOIN` (8 Data Mahasiswa)
-
-![Hasil query JOIN 8 data mahasiswa](Images/5.png)
-
-### 6. Aplikasi WPF Menampilkan Data dari SQL Server
-
-![Aplikasi WPF Student Registration Manager dengan SQL Server](Images/6.png)
