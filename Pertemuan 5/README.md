@@ -5,7 +5,7 @@
 
 Latihan Kelas Minggu 5 ini merupakan kelanjutan langsung dari Meet 4. Aplikasi registrasi mahasiswa dan fitur intinya tetap dipertahankan, kemudian struktur program dipisahkan menggunakan pola **Model-View-ViewModel (MVVM)**. Perubahan ini membuat kode lebih terorganisasi tanpa mengubah hubungan antara form, data mahasiswa, dan operasi CRUD.
 
-## Fokus Meet 5
+## Fokus Pertemuan 5
 
 Fokus utama tugas ini adalah menerapkan MVVM pada aplikasi WPF:
 
