@@ -2,6 +2,10 @@
 
 Aplikasi ini adalah **Calculator Sederhana**, kalkulator desktop berbasis **Windows Forms** menggunakan C# dan .NET 10. Project ini memenuhi studi kasus praktikum NET Programming dan menambahkan pengembangan sederhana dari bagian tantangan pada panduan.
 
+Nama : Haenu Narendra Ramadhani
+NRP : 5025231272
+
+
 ## Fitur
 
 - Penjumlahan, pengurangan, perkalian, dan pembagian.
