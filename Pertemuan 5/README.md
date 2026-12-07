@@ -1,9 +1,9 @@
-# Meet 5 - Student Registration Manager dengan MVVM
+# Pertemuan 5 - Student Registration Manager dengan MVVM
 
-**Nama**  : Leyan Harits R W  
-**NRP**   : 5025231288
+**Nama**  : Haenu Narendra Ramadhani  
+**NRP**   : 5025231272
 
-Meet 5 merupakan kelanjutan langsung dari Meet 4. Aplikasi registrasi mahasiswa dan fitur intinya tetap dipertahankan, kemudian struktur program dipisahkan menggunakan pola **Model-View-ViewModel (MVVM)**. Perubahan ini membuat kode lebih terorganisasi tanpa mengubah hubungan antara form, data mahasiswa, dan operasi CRUD.
+Latihan Kelas Minggu 5 ini merupakan kelanjutan langsung dari Meet 4. Aplikasi registrasi mahasiswa dan fitur intinya tetap dipertahankan, kemudian struktur program dipisahkan menggunakan pola **Model-View-ViewModel (MVVM)**. Perubahan ini membuat kode lebih terorganisasi tanpa mengubah hubungan antara form, data mahasiswa, dan operasi CRUD.
 
 ## Fokus Meet 5
 
@@ -14,25 +14,6 @@ Fokus utama tugas ini adalah menerapkan MVVM pada aplikasi WPF:
 3. **Model** mendefinisikan data mahasiswa.
 4. **Repository** menjadi lapisan penyimpanan data sementara.
 5. **RelayCommand** menghubungkan tombol XAML ke aksi ViewModel tanpa event handler di code-behind.
-
-Alur aplikasi:
-
-```text
-Pengguna
-    |
-    v
-MainWindow.xaml
-    |  Data Binding dan ICommand
-    v
-MahasiswaViewModel
-    |
-    +--> MahasiswaRepository
-    |        |
-    |        v
-    |    Mahasiswa Model
-    |
-    +--> Validasi dan notifikasi
-```
 
 ## Fitur Aplikasi
 
@@ -79,14 +60,6 @@ Meet 5 memisahkan tampilan, data, dan logika menggunakan pola MVVM.
 ```text
 Meet 5/
 ├── README.md
-├── Images/
-│   ├── 1.png
-│   ├── 2.png
-│   ├── 3.png
-│   ├── 4.png
-│   ├── 5.png
-│   ├── 6.png
-│   └── 7.png
 └── StudentRegistrationApp/
     ├── App.xaml
     ├── App.xaml.cs
@@ -102,32 +75,3 @@ Meet 5/
     └── StudentRegistrationApp.csproj
 ```
 
-## Dokumentasi Uji Coba
-
-### 1. Menyimpan Data Pertama
-
-![Data pertama berhasil disimpan](Images/1.png)
-
-### 2. Menyimpan Data Kedua
-
-![Data kedua berhasil disimpan](Images/2.png)
-
-### 3. Menyimpan Data Ketiga
-
-![Data ketiga berhasil disimpan](Images/3.png)
-
-### 4. Memilih Data untuk Diperbarui
-
-![Data dipilih untuk update](Images/4.png)
-
-### 5. Konfirmasi Update Berhasil
-
-![Update data berhasil](Images/5.png)
-
-### 6. Konfirmasi Penghapusan
-
-![Konfirmasi penghapusan data](Images/6.png)
-
-### 7. Hasil Setelah Data Dihapus
-
-![Data setelah penghapusan](Images/7.png)
