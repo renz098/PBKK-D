@@ -5,7 +5,7 @@
 
 latihan Pertemuan 6 melanjutkan aplikasi **Student Registration Manager** dari Pertemuan 5 dengan memindahkan penyimpanan data dari memory ke **SQL Server** menggunakan **ADO.NET (`Microsoft.Data.SqlClient`)**. Praktikum ini terbagi menjadi dua bagian utama: **Hands-On Lab 1** untuk perancangan dan pengujian database di SQL Server Management Studio (SSMS), serta **Hands-On Lab 2** untuk integrasi aplikasi desktop WPF dengan database tersebut.
 
-## Fokus Meet 6
+## Fokus Pertemuan 6
 
 1. **Hands-On Lab 1 (SQL Server & SSMS):**
    - Membuat database `StudentRegistrationDB` di instance `localhost\SQLEXPRESS`.
