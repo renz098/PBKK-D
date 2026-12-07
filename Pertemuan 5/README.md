@@ -58,7 +58,7 @@ Meet 5 memisahkan tampilan, data, dan logika menggunakan pola MVVM.
 ## Struktur Project
 
 ```text
-Meet 5/
+Pertemuan 5/
 ├── README.md
 └── StudentRegistrationApp/
     ├── App.xaml
